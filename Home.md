@@ -4,4 +4,4 @@ This will house any docs that are related to the site.
 
 ## Documents:
 
-1. SupaBase
+1. [Supabase](https://github.com/MGFNolan/hebden-bridge-chess-club/wiki/SupaBase)
